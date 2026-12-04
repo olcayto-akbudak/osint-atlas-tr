@@ -1,0 +1,6 @@
+# Derleme çıktıları
+*.exe
+/bin/
+/dist/
+# Yerel veri
+.env
